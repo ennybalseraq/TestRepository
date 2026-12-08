@@ -21,13 +21,17 @@ class MainActivity : ComponentActivity() {
             GitTestTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
                     Greeting(
-                        name = "Android",
+                        name = "Escribe tu nombre",
                         modifier = Modifier.padding(innerPadding)
                     )
                 }
             }
         }
     }
+}
+@Composable
+fun Test(){
+
 }
 
 @Composable
